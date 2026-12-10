@@ -3,7 +3,7 @@
  "package": "corner",
  "version": "1.0.0",
  "title": "مكتبة corner للغة APL",
- "description": "مكتبة corner للغة APL. كلمات عربية للغة APL تلف حزمة corner.",
+ "description": "رسم مخططات الزوايا للمتغيرات بأسماء عربية: الكمّيات ومحاور المعاملات.",
  "entry": "corner_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
